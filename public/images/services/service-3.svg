@@ -1,0 +1,16 @@
+<!-- TODO: remplacer par une photo réelle de service -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="s3" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#231942"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#s3)"/>
+  <circle cx="380" cy="400" r="190" fill="#8B5CF6" fill-opacity="0.18"/>
+  <rect x="260" y="320" width="280" height="165" rx="32" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="5"/>
+  <circle cx="345" cy="402" r="12" fill="#FF5A36"/>
+  <circle cx="400" cy="402" r="12" fill="#FFFFFF" fill-opacity="0.8"/>
+  <circle cx="455" cy="402" r="12" fill="#FFFFFF" fill-opacity="0.5"/>
+</svg>

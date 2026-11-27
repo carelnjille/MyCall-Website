@@ -1,0 +1,6 @@
+<!-- TODO: remplacer par un logo réel et autorisé -->
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" fill="none">
+  <rect x="2" y="8" width="24" height="24" rx="6" fill="#1F2937"/>
+  <path d="M9 20H19M14 15V25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="34" y="25" fill="#1F2937" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.04em">MÉDIA QUÉBEC</text>
+</svg>

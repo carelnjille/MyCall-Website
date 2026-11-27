@@ -1,0 +1,14 @@
+<!-- TODO: remplacer par une photo réelle de service -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="s5" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#s5)"/>
+  <circle cx="400" cy="410" r="185" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="5"/>
+  <circle cx="400" cy="410" r="115" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="5"/>
+  <circle cx="400" cy="410" r="36" fill="#FF5A36"/>
+</svg>

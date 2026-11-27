@@ -1,0 +1,6 @@
+<!-- TODO: remplacer par une photo réelle -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="24" fill="#FFF1ED"/>
+  <circle cx="120" cy="92" r="38" fill="#FF5A36"/>
+  <path d="M52 214c10-42 36-64 68-64s58 22 68 64" fill="#0B0B0F"/>
+</svg>
