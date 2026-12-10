@@ -32,7 +32,7 @@ export const faqData = {
       id: 'security',
       question: 'Comment la sécurité et la confidentialité des données sont-elles assurées ?',
       answer:
-        'Toutes les communications et transcriptions sont chiffrées en transit et au repos. Nous configurons les accès selon le principe du moindre privilège et nos pratiques sont conçues pour respecter les exigences de confidentialité au Québec (Loi 25).',
+        'Toutes les communications et transcriptions sont chiffrées en transit et au repos. Nous configurons les accès selon le principe du moindre privilège et nos pratiques sont conçues pour respecter les lois canadiennes sur la confidentialité (LPRPDE et Loi 25).',
     },
     {
       id: 'fallback',
@@ -44,7 +44,7 @@ export const faqData = {
       id: 'languages',
       question: 'Quelles langues et accents sont supportés ?',
       answer:
-        'Nos agents maîtrisent le français (y compris les expressions et le vocabulaire courants du Québec) ainsi que l’anglais, avec détection automatique de la langue dès les premiers mots de l’appelant.',
+        'Nos agents maîtrisent le français canadien ainsi que l’anglais, avec détection automatique de la langue dès les premiers mots de l’appelant.',
     },
     {
       id: 'pricing-trial',

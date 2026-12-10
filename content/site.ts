@@ -4,13 +4,13 @@ export const siteConfig = {
   legalName: 'MyCall IA Inc.',
   tagline: 'Aucun appel manqué. Chaque appel devient une opportunité.',
   description:
-    "MyCall automatise la gestion des appels des petites entreprises de services au Québec grâce à des agents vocaux IA : prise d'appels 24/7, prise de rendez-vous, réponses aux questions, envoi d'e-mails Gmail et qualification de leads.",
+    "MyCall automatise la gestion des appels des petites entreprises de services au Canada grâce à des agents vocaux IA : prise d'appels 24/7, prise de rendez-vous, réponses aux questions, envoi d'e-mails Gmail et qualification de leads.",
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://mycall.ca',
   locale: 'fr_CA',
-  email: 'bonjour@mycall.ca', // TODO: remplacer par l'adresse e-mail réelle
-  phone: '+1 (514) 555-0192', // TODO: remplacer par le numéro réel
-  phoneHref: 'tel:+15145550192',
-  city: 'Montréal, Québec, Canada',
+  email: 'mycall.supports@gmail.com',
+  phone: '+1 613-514-1706',
+  phoneHref: 'tel:+16135141706',
+  city: 'Ottawa, Ontario, Canada',
   social: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com' }, // TODO: remplacer par le lien LinkedIn réel
     { label: 'Instagram', href: 'https://www.instagram.com' }, // TODO: remplacer par le lien Instagram réel
@@ -23,23 +23,22 @@ export const siteConfig = {
     { label: 'Contact', href: '/contact' },
   ],
   hero: {
-    eyebrow: 'AGENTS VOCAUX IA • QUÉBEC',
     headline: 'AUCUN APPEL MANQUÉ. CHAQUE APPEL DEVIENT UNE OPPORTUNITÉ.',
     subtitle:
-      "Votre réceptionniste vocal IA répond 24 h/24, réserve vos rendez-vous, qualifie vos prospects et envoie les suivis par e-mail — installation gratuite et essai gratuit d'un mois.",
-    ctaLabel: "Essai gratuit d'un mois",
+      "Votre réceptionniste vocal IA répond 24 h/24, réserve vos rendez-vous, qualifie vos prospects et envoie les suivis par e-mail, avec installation gratuite et essai de 14 jours.",
+    ctaLabel: 'Je prends mon essai de 14 jours',
     ctaHref: '/tarification',
-    imageSrc: '/images/hero.svg', // TODO: remplacer par une photo réaliste /public/images/hero.jpg libre de droits
+    imageSrc: '/images/missed-call-hero.jpeg',
     imageAlt: "Centre d'appels moderne et service client automatisé par MyCall",
   },
   presentation: {
-    text: "MyCall déploie des agents vocaux IA sur mesure pour les petites entreprises de services au Québec — cliniques dentaires, plomberie, CVC, cabinets d'avocats, centres médico-esthétiques, gestion immobilière et cliniques vétérinaires. Chaque appel est pris en charge en quelques secondes, les rendez-vous sont réservés directement à votre agenda, et les résumés arrivent automatiquement dans votre boîte Gmail.",
+    text: "MyCall déploie des agents vocaux IA sur mesure pour les petites entreprises de services au Canada : cliniques dentaires, plomberie, CVC, cabinets d'avocats, centres médico-esthétiques, gestion immobilière et cliniques vétérinaires. Chaque appel est pris en charge en quelques secondes, les rendez-vous sont réservés directement à votre agenda, et les résumés arrivent automatiquement dans votre boîte Gmail.",
     ctaLabel: 'Voir la tarification',
     ctaHref: '/tarification',
   },
   positioning: {
     brand: 'MyCall',
     statement: 'Chaque appel capté. Chaque client accueilli. Sans effort.',
-    subtext: 'L’agence québécoise d’agents vocaux IA pensée pour les PME de services.',
+    subtext: 'L’agence canadienne d’agents vocaux IA basée à Ottawa, pensée pour les PME de services.',
   },
 } as const;

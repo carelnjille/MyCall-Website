@@ -185,7 +185,7 @@ export function ContactForm({ defaultPlan, titleAs = 'h2' }: ContactFormProps) {
                   type="tel"
                   autoComplete="tel"
                   className="w-full bg-transparent border-b border-white/25 focus:border-[#FF5A36] py-3 text-base text-white placeholder:text-white/30 focus:outline-none transition-colors"
-                  placeholder="(514) 555-0192"
+                  placeholder="(613) 555-0192"
                   {...register('phone')}
                 />
               </div>

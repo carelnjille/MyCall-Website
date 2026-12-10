@@ -8,8 +8,8 @@ export interface PartnerLogo {
 
 export const partnerLogos: PartnerLogo[] = [
   {
-    id: 'radio-quebec',
-    name: 'Média Québec Tech',
+    id: 'media-canada',
+    name: 'Média Canada Tech',
     category: 'media',
     src: '/logos/logo-media-1.svg',
   },
@@ -20,8 +20,8 @@ export const partnerLogos: PartnerLogo[] = [
     src: '/logos/logo-ai-1.svg',
   },
   {
-    id: 'montreal-business',
-    name: 'Journal PME Montréal',
+    id: 'ottawa-business',
+    name: 'Journal PME Ottawa',
     category: 'media',
     src: '/logos/logo-media-2.svg',
   },

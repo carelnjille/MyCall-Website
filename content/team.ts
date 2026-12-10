@@ -12,7 +12,7 @@ export const teamMembers: TeamMember[] = [
     id: 'member-1',
     name: 'Marc-Antoine Tremblay', // TODO: remplacer
     role: 'Co-fondateur & Stratégie produit',
-    bio: 'Conçoit l’expérience conversationnelle des agents et accompagne les PME québécoises dans leur déploiement.',
+    bio: 'Conçoit l’expérience conversationnelle des agents et accompagne les PME canadiennes dans leur déploiement.',
     photoSrc: '/images/avatars/team-1.svg',
   },
   {

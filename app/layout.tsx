@@ -15,7 +15,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Agents vocaux IA pour PME au Québec`,
+    default: `${siteConfig.name} | Agents vocaux IA pour PME au Canada`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -24,12 +24,12 @@ export const metadata: Metadata = {
     locale: siteConfig.locale,
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: `${siteConfig.name} — ${siteConfig.tagline}`,
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description: siteConfig.description,
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${siteConfig.name} — ${siteConfig.tagline}`,
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description: siteConfig.description,
   },
   alternates: {
@@ -51,8 +51,8 @@ export default function RootLayout({
     telephone: siteConfig.phone,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Montréal',
-      addressRegion: 'QC',
+      addressLocality: 'Ottawa',
+      addressRegion: 'ON',
       addressCountry: 'CA',
     },
     description: siteConfig.description,

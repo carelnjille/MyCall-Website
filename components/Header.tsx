@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Menu, PhoneCall, X } from 'lucide-react';
+import { ArrowRight, Menu, X } from 'lucide-react';
 import { siteConfig } from '@/content/site';
 
 export function Header() {
@@ -50,28 +50,25 @@ export function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
+        className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
           useDarkHeaderBar
             ? scrolled
-              ? 'bg-[#0B0B0F]/85 backdrop-blur-lg border-b border-white/10 text-white'
+              ? 'bg-[#0B0B0F]/60 backdrop-blur-xl backdrop-saturate-150 border-b border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.35)] text-white'
               : 'bg-transparent text-white'
             : scrolled
-              ? 'bg-white/85 backdrop-blur-lg border-b border-black/10 text-[#0B0B0F]'
+              ? 'bg-white/65 backdrop-blur-xl backdrop-saturate-150 border-b border-black/10 shadow-[0_4px_24px_rgba(0,0,0,0.06)] text-[#0B0B0F]'
               : useLightTextOnTop
                 ? 'bg-transparent text-white'
-                : 'bg-white/85 backdrop-blur-lg border-b border-black/5 text-[#0B0B0F]'
+                : 'bg-white/65 backdrop-blur-xl backdrop-saturate-150 border-b border-black/5 text-[#0B0B0F]'
         }`}
       >
-        <div className="mx-auto max-w-7xl px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
-          {/* Logo à gauche */}
+        <div className="w-full px-5 sm:px-8 lg:px-10 h-16 sm:h-20 flex items-center justify-between">
+          {/* Titre MyCall à gauche */}
           <Link
             href="/"
-            className="inline-flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A36] rounded-full"
-            aria-label="MyCall — Retour à l'accueil"
+            className="inline-flex items-center font-extrabold text-xl sm:text-2xl tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A36] rounded-lg"
+            aria-label="MyCall, retour à l'accueil"
           >
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#FF5A36] text-white">
-              <PhoneCall className="h-4 w-4" aria-hidden="true" />
-            </span>
             <span>{siteConfig.name}</span>
           </Link>
 
@@ -106,15 +103,12 @@ export function Header() {
             transition={{ duration: prefersReducedMotion ? 0 : 0.25, ease: 'easeOut' }}
             className="fixed inset-0 z-[60] bg-[#0B0B0F] text-white flex flex-col justify-between px-6 sm:px-10 py-6 sm:py-8 overflow-y-auto"
           >
-            <div className="mx-auto w-full max-w-7xl flex items-center justify-between">
+            <div className="w-full flex items-center justify-between">
               <Link
                 href="/"
                 onClick={() => setOpenForPath(null)}
-                className="inline-flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight text-white"
+                className="inline-flex items-center font-extrabold text-xl sm:text-2xl tracking-tight text-white"
               >
-                <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#FF5A36] text-white">
-                  <PhoneCall className="h-4 w-4" aria-hidden="true" />
-                </span>
                 <span>{siteConfig.name}</span>
               </Link>
 
@@ -177,7 +171,7 @@ export function Header() {
             </nav>
 
             <div className="mx-auto w-full max-w-7xl text-xs text-gray-500">
-              © {new Date().getFullYear()} {siteConfig.name} — Agents vocaux IA pour PME au Québec.
+              © {new Date().getFullYear()} {siteConfig.name} | Agents vocaux IA pour PME au Canada.
             </div>
           </motion.div>
         ) : null}

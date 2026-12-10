@@ -13,5 +13,5 @@ export const trustData: TrustData = {
   maxRating: '5',
   starsCount: 5,
   // TODO: remplacer par le chiffre réel d'entreprises accompagnées
-  mention: 'Ils nous font confiance — +120 entreprises de services au Québec',
+  mention: '120+ au Canada nous font confiance',
 };

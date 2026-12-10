@@ -155,9 +155,9 @@ export const servicesPageSections: ServicesPageSection[] = [
         id: 'feat-1',
         emoji: '🌐',
         iconName: 'globe',
-        title: 'Bilingue français québécois & anglais',
+        title: 'Bilingue français & anglais canadien',
         description:
-          'Compréhension naturelle des expressions locales du Québec et bascule fluide vers l’anglais selon l’appelant.',
+          'Compréhension naturelle des accents et expressions du Canada, avec bascule fluide entre français et anglais.',
       },
       {
         id: 'feat-2',
@@ -181,7 +181,7 @@ export const servicesPageSections: ServicesPageSection[] = [
         iconName: 'shield',
         title: 'Journalisation et confidentialité',
         description:
-          'Transcriptions horodatées, contrôle des accès et pratiques alignées avec les exigences de la Loi 25 au Québec.',
+          'Transcriptions horodatées, contrôle des accès et pratiques alignées avec les lois canadiennes sur la confidentialité (LPRPDE / Loi 25).',
       },
       {
         id: 'feat-5',
@@ -206,7 +206,7 @@ export const servicesPageSections: ServicesPageSection[] = [
     eyebrow: 'PAR SECTEUR D’ACTIVITÉ',
     title: 'Nos services les plus utilisés',
     subtitle:
-      'Des agents vocaux calibrés pour les réalités des petites entreprises de services au Québec.',
+      'Des agents vocaux calibrés pour les réalités des petites entreprises de services au Canada.',
     items: [
       {
         id: 'sector-1',

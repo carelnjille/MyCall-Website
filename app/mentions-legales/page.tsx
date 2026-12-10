@@ -15,7 +15,7 @@ export default function MentionsLegalesPage() {
         <SectionHeading
           eyebrow="INFORMATIONS LÉGALES"
           title="Mentions légales"
-          subtitle="// TODO: compléter avec les informations juridiques officielles de votre société au Québec."
+          subtitle="// TODO: compléter avec les informations juridiques officielles de votre société au Canada."
           titleAs="h1"
         />
 
@@ -23,7 +23,7 @@ export default function MentionsLegalesPage() {
           <div>
             <h2 className="text-lg font-bold text-[#0B0B0F]">Éditeur du site</h2>
             <p className="mt-2">
-              {siteConfig.legalName} — {siteConfig.city}
+              {siteConfig.legalName}, {siteConfig.city}
               <br />
               Courriel : {siteConfig.email}
               <br />

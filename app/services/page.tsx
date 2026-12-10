@@ -25,11 +25,11 @@ import { GradientHairline } from '@/components/GradientHairline';
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    "Découvrez nos agents vocaux IA pour PME au Québec : prise d'appels 24/7, prise de rendez-vous, qualification de leads et envoi d'e-mails Gmail.",
+    "Découvrez nos agents vocaux IA pour PME au Canada : prise d'appels 24/7, prise de rendez-vous, qualification de leads et envoi d'e-mails Gmail.",
   openGraph: {
     title: 'Services | MyCall',
     description:
-      "Automatisation complète des appels pour cliniques, artisans, cabinets et gestionnaires immobiliers au Québec.",
+      "Automatisation complète des appels pour cliniques, artisans, cabinets et gestionnaires immobiliers partout au Canada.",
   },
 };
 
@@ -77,7 +77,7 @@ export default function ServicesPage() {
           <SectionHeading
             eyebrow="NOS SERVICES"
             title="Tout ce que votre agent vocal IA gère pour vous"
-            subtitle="Une architecture vocale pensée pour les petites entreprises de services au Québec : accueil immédiat, intégration à votre agenda et suivis Gmail automatisés."
+            subtitle="Une architecture vocale pensée pour les petites entreprises de services au Canada : accueil immédiat, intégration à votre agenda et suivis Gmail automatisés."
             titleAs="h1"
           />
         </div>

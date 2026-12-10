@@ -7,7 +7,7 @@ export interface TimelineMilestone {
 
 export const aboutContent = {
   eyebrow: 'À PROPOS DE MYCALL',
-  title: 'Née au Québec pour libérer les PME du téléphone manqué',
+  title: 'Née à Ottawa pour libérer les PME canadiennes du téléphone manqué',
   intro:
     "Chez MyCall, nous bâtissons des agents vocaux IA fiables, chaleureux et simples à déployer pour que les petites entreprises de services puissent se concentrer sur leur métier sans jamais perdre un client.",
   timelineTitle: 'Notre histoire',
@@ -19,17 +19,17 @@ export const aboutContent = {
       year: '2024',
       title: 'Le constat sur le terrain (exemple)',
       description:
-        'En échangeant avec des cliniques dentaires et des entrepreneurs en plomberie à Montréal, nous réalisons que près d’un appel sur trois reste sans réponse aux heures de pointe.',
+        'En échangeant avec des cliniques dentaires et des entrepreneurs en plomberie à Ottawa, nous réalisons que près d’un appel sur trois reste sans réponse aux heures de pointe.',
     },
     {
       year: '2025',
       title: 'Premiers agents vocaux bilingues (exemple)',
       description:
-        'Développement de notre moteur conversationnel adapté au français québécois, couplé à la prise de rendez-vous temps réel et aux résumés Gmail.',
+        'Développement de notre moteur conversationnel bilingue (français et anglais canadiens), couplé à la prise de rendez-vous temps réel et aux résumés Gmail.',
     },
     {
       year: '2026',
-      title: 'Déploiement partout au Québec (exemple)',
+      title: 'Déploiement partout au Canada (exemple)',
       description:
         'MyCall accompagne désormais des dizaines de PME de services avec installation gratuite et un mois d’essai sans risque.',
     },

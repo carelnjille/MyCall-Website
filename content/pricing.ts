@@ -78,7 +78,7 @@ export const pricingPlans: PricingPlan[] = [
       'Intégrations CRM et logiciels métier sur mesure',
       'Qualification avancée avec routage par équipe',
       'Optimisation continue des scripts chaque mois',
-      'Accompagnement dédié au Québec',
+      'Accompagnement dédié au Canada',
     ],
     footnote: 'Des limites s’appliquent',
   },

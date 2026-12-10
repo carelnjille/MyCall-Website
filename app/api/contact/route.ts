@@ -35,7 +35,7 @@ export async function POST(request: Request) {
     }
 
     const resendApiKey = process.env.RESEND_API_KEY;
-    const toEmail = process.env.CONTACT_TO_EMAIL || 'bonjour@mycall.ca';
+    const toEmail = process.env.CONTACT_TO_EMAIL || 'mycall.supports@gmail.com';
     const fromEmail = process.env.CONTACT_FROM_EMAIL || 'MyCall <onboarding@resend.dev>';
 
     if (resendApiKey) {
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
         from: fromEmail,
         to: [toEmail],
         replyTo: email,
-        subject: `Nouveau message MyCall — ${name}${company ? ` (${company})` : ''}`,
+        subject: `Nouveau message MyCall : ${name}${company ? ` (${company})` : ''}`,
         text: [
           `Nom : ${name}`,
           `E-mail : ${email}`,
@@ -68,7 +68,7 @@ export async function POST(request: Request) {
     }
 
     // Fallback sans clé Resend : journalisation claire côté serveur
-    console.log('[MyCall /api/contact] RESEND_API_KEY absente — soumission reçue :', {
+    console.log('[MyCall /api/contact] RESEND_API_KEY absente, soumission reçue :', {
       name,
       email,
       phone,

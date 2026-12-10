@@ -6,7 +6,7 @@ import { ContactForm } from '@/components/ContactForm';
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    "Contactez MyCall pour activer votre installation gratuite et votre essai gratuit d'un mois d'agent vocal IA au Québec.",
+    "Contactez MyCall à Ottawa pour activer votre installation gratuite et votre essai d'agent vocal IA partout au Canada.",
   openGraph: {
     title: 'Contact | MyCall',
     description: "Parlons de l'automatisation de vos appels dès aujourd'hui.",

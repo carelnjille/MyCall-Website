@@ -12,7 +12,7 @@ export const statsData: StatItem[] = [
     id: 'businesses',
     value: 120,
     suffix: '+',
-    title: 'Entreprises actives au Québec',
+    title: 'Entreprises actives au Canada',
     description:
       'Cliniques, artisans, cabinets et gestionnaires qui ne laissent plus sonner dans le vide.',
   },
@@ -30,7 +30,7 @@ export const statsData: StatItem[] = [
     suffix: '%',
     title: 'Satisfaction des appelants',
     description:
-      'Une voix chaleureuse, naturelle en français québécois comme en anglais.',
+      'Une voix chaleureuse, naturelle en français canadien comme en anglais.',
   },
   {
     id: 'monthly-minutes',

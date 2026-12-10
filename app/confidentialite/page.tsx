@@ -5,7 +5,8 @@ import { SectionHeading } from '@/components/SectionHeading';
 
 export const metadata: Metadata = {
   title: 'Politique de confidentialité',
-  description: 'Politique de confidentialité et protection des renseignements personnels (Loi 25) de MyCall.',
+  description:
+    'Politique de confidentialité et protection des renseignements personnels (LPRPDE / Loi 25) de MyCall.',
 };
 
 export default function ConfidentialitePage() {
@@ -13,7 +14,7 @@ export default function ConfidentialitePage() {
     <div className="pt-28 sm:pt-36 pb-20 px-5 sm:px-8 bg-white">
       <div className="mx-auto max-w-3xl space-y-8">
         <SectionHeading
-          eyebrow="CONFIDENTIALITÉ & LOI 25"
+          eyebrow="CONFIDENTIALITÉ & LPRPDE"
           title="Politique de confidentialité"
           subtitle="// TODO: faire réviser et compléter par un conseiller juridique selon vos traitements réels."
           titleAs="h1"

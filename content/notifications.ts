@@ -42,7 +42,7 @@ export const phoneNotifications: PhoneNotificationItem[] = [
     sender: 'MyCall • Qualification',
     time: "Aujourd'hui 14:28",
     title: 'Lead qualifié',
-    message: 'Demande de soumission validée (Montréal) — urgence élevée, fiche prête.',
+    message: 'Demande de soumission validée (Ottawa), urgence élevée, fiche prête.',
     badgeText: '🎯',
     badgeBg: '#3B82F6',
   },

@@ -42,8 +42,8 @@ export function ReviewsCarousel() {
       <div className="mx-auto max-w-7xl">
         <SectionHeading
           eyebrow="AVIS CLIENTS"
-          title="Des PME québécoises qui ne manquent plus un appel"
-          subtitle="Exemples de retours d’expérience — à remplacer par vos avis clients vérifiés."
+          title="Des PME canadiennes qui ne manquent plus un appel"
+          subtitle="Exemples de retours d’expérience, à remplacer par vos avis clients vérifiés."
         />
 
         <div

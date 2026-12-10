@@ -47,7 +47,7 @@ export const clientReviews: ClientReview[] = [
     quote:
       'Les appels pour nos immeubles sont triés entre urgences de maintenance et demandes de visite. Notre équipe gagne plus de deux heures par jour.',
     author: 'Patrick Desrosiers', // TODO: remplacer par un client réel
-    role: 'Gestionnaire immobilier, Groupe Habitation QC (exemple)',
+    role: 'Gestionnaire immobilier, Groupe Habitation Canada (exemple)',
   },
 ];
 
@@ -59,7 +59,7 @@ export const authorityTestimonials: AuthorityTestimonial[] = [
     quote:
       '« Dans les cliniques de proximité, l’expérience au téléphone détermine souvent si un nouveau patient reste ou appelle le concurrent suivant. Une réception vocale IA bien calibrée élimine ce point de friction sans déshumaniser l’accueil. »',
     author: 'Dr Jean-François Leduc', // TODO: remplacer par une autorité réelle
-    role: 'Conseiller en gestion de cliniques santé, Québec (exemple)',
+    role: 'Conseiller en gestion de cliniques santé, Ontario (exemple)',
   },
   {
     id: 'auth-2',
@@ -75,7 +75,7 @@ export const authorityTestimonials: AuthorityTestimonial[] = [
     photoSrc: '/images/avatars/authority-3.svg', // TODO: remplacer par une photo réelle
     photoAlt: 'Portrait de Benoît Caron',
     quote:
-      '« Les entrepreneurs en plomberie et CVC perdent des milliers de dollars en contrats simplement parce qu’ils sont sur un chantier. L’automatisation vocale devient un avantage compétitif incontournable au Québec. »',
+      '« Les entrepreneurs en plomberie et CVC perdent des milliers de dollars en contrats simplement parce qu’ils sont sur un chantier. L’automatisation vocale devient un avantage compétitif incontournable au Canada. »',
     author: 'Benoît Caron', // TODO: remplacer par une autorité réelle
     role: 'Directeur opérations, Réseau Artisans & Bâtiment (exemple)',
   },

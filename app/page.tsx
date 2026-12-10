@@ -17,10 +17,10 @@ import { FAQ } from '@/components/FAQ';
 import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'MyCall — Agents vocaux IA 24/7 pour PME de services au Québec',
+  title: 'MyCall | Agents vocaux IA 24/7 pour PME de services au Canada',
   description: siteConfig.description,
   openGraph: {
-    title: `MyCall — ${siteConfig.tagline}`,
+    title: `MyCall | ${siteConfig.tagline}`,
     description: siteConfig.description,
   },
 };
@@ -49,11 +49,7 @@ export default function HomePage() {
         />
 
         <div className="relative z-10 mx-auto max-w-4xl text-center flex flex-col items-center">
-          <p className="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-white/80">
-            {siteConfig.hero.eyebrow}
-          </p>
-
-          <h1 className="mt-4 text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight leading-[1.12] text-white">
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight leading-[1.12] text-white">
             {siteConfig.hero.headline}
           </h1>
 
@@ -85,20 +81,34 @@ export default function HomePage() {
             {siteConfig.hero.subtitle}
           </p>
 
-          {/* Gros bouton blanc avec flèche vers /tarification */}
-          <div className="mt-7">
+          {/* Bouton CTA principal vers /tarification */}
+          <div className="mt-8 flex flex-col items-center gap-4">
             <Link
               href={siteConfig.hero.ctaHref}
-              className="group inline-flex items-center rounded-full bg-white hover:bg-gray-100 text-[#0B0B0F] font-bold text-sm sm:text-base uppercase tracking-wider shadow-xl transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A36]"
+              className="group inline-flex items-center gap-4 rounded-full bg-white/95 hover:bg-white p-1.5 pl-7 sm:pl-8 pr-1.5 text-[#0B0B0F] shadow-[0_18px_45px_-12px_rgba(0,0,0,0.75),0_0_0_1px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_55px_-12px_rgba(255,90,54,0.45),0_0_0_1px_rgba(255,255,255,0.85)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF5A36]"
             >
-              <span className="pl-7 pr-5 py-3.5 sm:py-4">{siteConfig.hero.ctaLabel}</span>
-              <span className="pr-5 pl-4 py-3.5 sm:py-4 border-l border-black/10 flex items-center justify-center">
+              <span className="py-2 sm:py-2.5 text-sm sm:text-base font-bold tracking-tight text-[#0B0B0F]">
+                {siteConfig.hero.ctaLabel}
+              </span>
+              <span className="inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#FF5A36] text-white shadow-sm transition-all duration-300 group-hover:bg-[#0B0B0F] group-hover:scale-105">
                 <ArrowRight
-                  className="h-5 w-5 transition-transform group-hover:translate-x-1"
+                  className="h-4 w-4 sm:h-5 sm:w-5 transition-transform duration-300 group-hover:translate-x-0.5"
                   aria-hidden="true"
                 />
               </span>
             </Link>
+
+            <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs sm:text-sm text-white/75">
+              <span>Installation gratuite</span>
+              <span aria-hidden="true" className="text-[#FF5A36]">
+                •
+              </span>
+              <span>Sans engagement caché</span>
+              <span aria-hidden="true" className="text-[#FF5A36]">
+                •
+              </span>
+              <span>Disponible 24/7</span>
+            </p>
           </div>
         </div>
       </section>

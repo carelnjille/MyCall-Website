@@ -12,11 +12,11 @@ import { GradientHairline } from '@/components/GradientHairline';
 export const metadata: Metadata = {
   title: 'À propos',
   description:
-    "Découvrez l'histoire de MyCall, notre approche des agents vocaux IA au Québec et l'équipe derrière le service.",
+    "Découvrez l'histoire de MyCall, notre approche des agents vocaux IA au Canada et l'équipe derrière le service.",
   openGraph: {
     title: 'À propos | MyCall',
     description:
-      "L'agence québécoise qui aide les petites entreprises de services à ne plus jamais manquer un appel.",
+      "L'agence canadienne basée à Ottawa qui aide les petites entreprises de services à ne plus jamais manquer un appel.",
   },
 };
 
@@ -121,7 +121,7 @@ export default function AProposPage() {
           <SectionHeading
             eyebrow="L’ÉQUIPE"
             title="Les visages derrière vos agents vocaux"
-            subtitle="Profils d'exemple — à remplacer par les membres réels de votre équipe dans /content/team.ts."
+            subtitle="Profils d'exemple, à remplacer par les membres réels de votre équipe dans /content/team.ts."
           />
 
           <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
